@@ -1,0 +1,360 @@
+/* 🎨 style.css - Design simples, infantil e consistente */
+:root {
+  --bg: #f7fbff;
+  --card: #ffffff;
+  --accent: #0072ff;
+  --accent-dark: #0052d4;
+  --accent-2: #f5a623;
+  --text: #333;
+  --muted: #666;
+  --success: #2ecc71;
+  --danger: #e74c3c;
+  --radius: 14px;
+  --pad: 18px;
+  --shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  line-height: 1.5;
+}
+
+/* 🔹 Cabeçalho */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.header nav a {
+  color: white;
+  margin-left: 14px;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+
+.header nav a:hover,
+.header nav a.active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* 🔹 Banner */
+.banner {
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.banner.small {
+  padding: 18px;
+  text-align: left;
+  background: linear-gradient(90deg, #ffffff, #f0f8ff);
+  border-bottom: 1px solid #e6f0ff;
+}
+
+.banner h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+/* 🔹 Containers e Cards */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: var(--card);
+  padding: var(--pad);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: var(--accent-dark);
+}
+
+/* 🔹 Módulos */
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.module-card {
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* 🔹 Botões */
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  border: none;
+}
+
+.btn:hover {
+  background: var(--accent-dark);
+  transform: scale(1.05);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+.btn.ghost:hover {
+  background: var(--accent);
+  color: white;
+}
+
+/* 🔹 Rodapé */
+.footer {
+  text-align: center;
+  padding: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  background: #f0f6ff;
+  border-top: 1px solid #d9e6ff;
+}
+
+/* 🔹 Página de Login */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(180deg, var(--accent-dark), var(--accent));
+}
+
+.login-container {
+  display: flex;
+  width: 900px;
+  height: 500px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.esquerda {
+  flex: 1;
+  background: linear-gradient(200deg, var(--accent), var(--accent-dark));
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px;
+}
+
+.esquerda h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.esquerda p {
+  margin: 15px 0 30px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.ghost {
+  background: #fff;
+  color: #0052d4;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.direita {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+.direita h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: var(--accent-dark);
+}
+
+.direita p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.input-box {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-box input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 6px rgba(0, 114, 255, 0.3);
+}
+
+.esqueci {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.esqueci a {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+.esqueci:hover {
+  text-decoration: underline;
+}
+
+
+/* 🔹 Quiz */
+.quiz .q {
+  background: linear-gradient(180deg, #fff, #f7faff);
+  padding: 14px;
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  border: 1px solid #eef8ff;
+}
+
+.quiz .q-title {
+  margin: 0 0 8px;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.quiz label {
+  display: block;
+  padding: 10px;
+  border-radius: var(--radius);
+  margin-bottom: 8px;
+  border: 1px dashed #cfe2ff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quiz label:hover {
+  background: #f0f6ff;
+}
+
+.quiz input[type="radio"] {
+  display: none;
+}
+
+.quiz input[type="radio"]:checked + label {
+  background: #e7f4ff;
+  border: 1px solid var(--accent);
+}
+
+.quiz .feedback {
+  display: none;
+  padding: 8px;
+  border-radius: var(--radius);
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.quiz input[type="radio"]:checked + label + .feedback {
+  display: block;
+}
+
+.quiz .feedback.correct {
+  background: rgba(46, 204, 113, 0.12);
+  color: var(--success);
+  border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+.quiz .feedback.wrong {
+  background: rgba(231, 76, 60, 0.08);
+  color: var(--danger);
+  border: 1px solid rgba(231, 76, 60, 0.2);
+}
+
+/* 🔹 Responsividade */
+@media (max-width: 720px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .video-wrap iframe {
+    width: 100%;
+    height: 220px;
+  }
+}
